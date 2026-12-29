@@ -3,12 +3,12 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   const opportunities = [
-      /*
+
     {
       id: 1,
-      title: "Card Making Event",
+      title: "Bookmark Making",
       organization: "Sending Smiles",
-      date: "November 20th, 2026",
+      date: "December 15th - January 9th",
       time: "Drop off at NCHS Library",
       link: "opportunity.html"
     }    /*,
